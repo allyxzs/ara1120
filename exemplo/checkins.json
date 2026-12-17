@@ -1,0 +1,60 @@
+{
+  "checkins": [
+    {
+      "date": "2026-12-04",
+      "anxiety": 6,
+      "sleepHours": 6.0,
+      "triggers": [
+        "work"
+      ],
+      "coping": [
+        "breathing"
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "anxiety": 7,
+      "sleepHours": 5.5,
+      "triggers": [
+        "work",
+        "poor_sleep"
+      ],
+      "coping": [
+        "none"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "anxiety": 5,
+      "sleepHours": 6.5,
+      "triggers": [
+        "news"
+      ],
+      "coping": [
+        "walk"
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "anxiety": 6,
+      "sleepHours": 6.0,
+      "triggers": [
+        "money"
+      ],
+      "coping": [
+        "journal"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "anxiety": 4,
+      "sleepHours": 7.5,
+      "triggers": [
+        "none"
+      ],
+      "coping": [
+        "walk"
+      ]
+    }
+  ]
+}
